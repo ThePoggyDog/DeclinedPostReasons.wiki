@@ -44,6 +44,9 @@ You cannot only offer future revenue. The only time % can be offered as a standa
 ***
 Hidden Devs no longer supports the continuation of Investing.
 
+### For hire (wrong catagory)
+Posts of people offering their services should be posted here.
+
 
 
 
