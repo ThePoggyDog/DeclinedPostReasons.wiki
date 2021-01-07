@@ -1,1 +1,1 @@
-Welcome to the DeclinedPostReasons wiki!
+Hello welcome to a simple rundown of what is needed
