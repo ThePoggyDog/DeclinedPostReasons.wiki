@@ -40,6 +40,8 @@ All posts need exactly three examples and you did not include the minimum requir
 ***
 You cannot only offer future revenue. The only time % can be offered as a standalone payment type is when your project is out and making income with a following.
 
+All posts require ROBUX or USD as payment, as a percentage cannot be placed as liability if the game falls head on heels.
+
 ### Investing
 ***
 Hidden Devs no longer supports the continuation of Investing.
