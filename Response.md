@@ -6,4 +6,4 @@ Your Application has been declined
 
 https://hiddendevelopers.com/index.php?/topic/27984-mesh-creator-application-baga/
 
-![](https://gyazo.com/e51e4c5b4420f0fac4e02fb18a4a6030)
+![](https://i.gyazo.com/e51e4c5b4420f0fac4e02fb18a4a6030.png)
